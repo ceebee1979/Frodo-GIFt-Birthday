@@ -1,7 +1,7 @@
 body {
     text-align: center;
     font-family: 'Happy Monkey', cursive;
-    background: linear-gradient(Grey, white);
+    background: linear-gradient(Grey, rgb(255, 255, 255));
     color: lawngreen;
 }
 
